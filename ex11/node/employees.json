@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Johnson",
+    "department": "Engineering",
+    "designation": "Software Engineer",
+    "email": "alice.johnson@example.com",
+    "salary": 75000
+  },
+  {
+    "id": 2,
+    "name": "Bob Smith",
+    "department": "Marketing",
+    "designation": "Marketing Manager",
+    "email": "bob.smith@example.com",
+    "salary": 65000
+  },
+  {
+    "id": 3,
+    "name": "Carol Williams",
+    "department": "Human Resources",
+    "designation": "HR Specialist",
+    "email": "carol.williams@example.com",
+    "salary": 55000
+  },
+  {
+    "id": 4,
+    "name": "David Brown",
+    "department": "Finance",
+    "designation": "Financial Analyst",
+    "email": "david.brown@example.com",
+    "salary": 70000
+  },
+  {
+    "id": 5,
+    "name": "Eva Davis",
+    "department": "Engineering",
+    "designation": "Senior Developer",
+    "email": "eva.davis@example.com",
+    "salary": 90000
+  }
+]

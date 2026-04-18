@@ -1,0 +1,18 @@
+{
+  "name": "food-delivery-demo",
+  "version": "1.0.0",
+  "description": "Simple static food delivery demo with Node.js + Express (no DB)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  },
+  "author": "",
+  "license": "MIT"
+}

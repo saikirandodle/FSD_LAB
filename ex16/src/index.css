@@ -1,0 +1,18 @@
+body {
+  margin: 0;
+  font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
+  color: #23364f;
+  background:
+    radial-gradient(circle at 0% 0%, rgba(72, 156, 255, 0.2), transparent 34%),
+    radial-gradient(circle at 100% 0%, rgba(40, 179, 151, 0.22), transparent 34%),
+    #eef5ff;
+  min-height: 100vh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+#root {
+  min-height: 100vh;
+}

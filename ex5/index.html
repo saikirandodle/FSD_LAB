@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Food Delivery</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🍽️ Food Delivery</h1>
+    <h2>Select Your Favorite Food</h2>
+
+    <div class="food-box">
+        <img src="/images/pizza.jpg" alt="Pizza">
+        <h3>Pizza</h3>
+        <form action="/order" method="GET">
+            <input type="hidden" name="food" value="Pizza">
+            <button type="submit">Order Pizza</button>
+        </form>
+    </div>
+
+    <div class="food-box">
+        <img src="/images/biryani.jpg" alt="Biryani">
+        <h3>Biryani</h3>
+        <form action="/order" method="GET">
+            <input type="hidden" name="food" value="Biryani">
+            <button type="submit">Order Biryani</button>
+        </form>
+    </div>
+
+    <div class="food-box">
+        <img src="/images/burger.jpg" alt="Burger">
+        <h3>Burger</h3>
+        <form action="/order" method="GET">
+            <input type="hidden" name="food" value="Burger">
+            <button type="submit">Order Burger</button>
+        </form>
+    </div>
+
+</div>
+
+</body>
+</html>

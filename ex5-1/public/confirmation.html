@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Order Confirmation</title>
+  <link rel="stylesheet" href="/css/style.css"/>
+</head>
+<body>
+  <main class="center">
+    <h1>Order Confirmed 🎉</h1>
+    <p id="msg">Thank you — your order is being processed.</p>
+    <a href="/">Back to restaurants</a>
+  </main>
+  <script>
+    const params = new URLSearchParams(location.search);
+    const id = params.get('orderId');
+    if (id) { document.getElementById('msg').textContent = 'Order ID: ' + id + '. Check server console for detailed order info.'; }
+  </script>
+</body>
+</html>

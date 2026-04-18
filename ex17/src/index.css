@@ -1,0 +1,231 @@
+:root {
+  --bg-start: #f6f4ef;
+  --bg-end: #e7ecef;
+  --ink: #1f2937;
+  --muted: #6b7280;
+  --accent: #0f766e;
+  --accent-strong: #115e59;
+  --panel: #ffffff;
+  --line: #d4d4d8;
+  --shadow: 0 24px 45px -30px rgba(15, 23, 42, 0.55);
+  --title: 'Poppins', 'Trebuchet MS', sans-serif;
+  --body: 'Manrope', 'Segoe UI', sans-serif;
+
+  font-family: var(--body);
+  color: var(--ink);
+  line-height: 1.5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 85% 10%, rgba(15, 118, 110, 0.17), transparent 42%),
+    radial-gradient(circle at 20% 80%, rgba(20, 83, 45, 0.12), transparent 34%),
+    linear-gradient(130deg, var(--bg-start), var(--bg-end));
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.store-shell {
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 2.5rem;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.25rem;
+}
+
+.brand {
+  font-family: var(--title);
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.menu {
+  display: flex;
+  gap: 0.65rem;
+}
+
+.menu a {
+  text-decoration: none;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.45rem 0.9rem;
+  transition: all 0.25s ease;
+  font-weight: 600;
+}
+
+.menu a:hover,
+.menu a.active {
+  color: #ffffff;
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.page-wrap {
+  animation: fade-up 380ms ease;
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  border-radius: 24px;
+  padding: clamp(1.1rem, 2.5vw, 2rem);
+  box-shadow: var(--shadow);
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--accent);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  font-size: 0.8rem;
+}
+
+h1 {
+  margin: 0.4rem 0 0.7rem;
+  font-family: var(--title);
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  line-height: 1.15;
+}
+
+.panel-copy {
+  margin: 0;
+  color: var(--muted);
+  max-width: 65ch;
+}
+
+.form-grid {
+  margin-top: 1.25rem;
+  display: grid;
+  gap: 0.9rem;
+}
+
+label {
+  display: grid;
+  gap: 0.32rem;
+  font-weight: 600;
+}
+
+input {
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 0.7rem 0.8rem;
+  font: inherit;
+}
+
+input:focus {
+  outline: 2px solid rgba(15, 118, 110, 0.28);
+  border-color: var(--accent);
+}
+
+.action-button {
+  border: none;
+  border-radius: 12px;
+  padding: 0.74rem 1rem;
+  background: linear-gradient(135deg, var(--accent), var(--accent-strong));
+  color: #ffffff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.action-button:hover {
+  filter: brightness(1.05);
+}
+
+.product-grid {
+  margin-top: 1.35rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.9rem;
+}
+
+.product-card {
+  border: 1px solid #d1d5db;
+  border-radius: 16px;
+  padding: 0.95rem;
+  background: #f8fafc;
+}
+
+.product-card h2 {
+  margin: 0.18rem 0 0.5rem;
+  font-size: 1.15rem;
+}
+
+.product-card p {
+  margin: 0;
+  color: #475569;
+}
+
+.product-category {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.product-footer {
+  margin-top: 0.82rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
+}
+
+.product-footer span {
+  font-size: 1.15rem;
+  font-weight: 800;
+}
+
+.product-footer button {
+  border: 1px solid #94a3b8;
+  border-radius: 999px;
+  padding: 0.35rem 0.82rem;
+  background: #ffffff;
+  cursor: pointer;
+}
+
+@media (max-width: 640px) {
+  .topbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .menu {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

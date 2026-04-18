@@ -1,0 +1,38 @@
+Experiment 8: Perform Count, Limit, Sort, and Skip operations on the given collections using
+MongoDB.
+
+Aim
+To perform Count, Limit, Sort, and Skip operations on a MongoDB collection and observe how these
+commands are used to manage and retrieve data efficiently.
+
+Theory
+Querying data in MongoDB is done using methods that allow filtering, retrieving, and structuring the
+results. Among these, Count, Limit, Sort, and Skip are important cursor operations that help in
+pagination, filtering, data analytics, and optimized data display.
+
+COUNT Documents
+Count is used to determine the total number of documents available in a collection or based on a given
+filtercondition.
+It is useful to calculate dataset size, number of matching records, and statistical analysis.
+Count how many documents are present in a collection: db.students.count()
+Count based on a filter (example: CSE students): db.students.count({ dept: "CSE" })
+
+
+LIMIT – Restrict Number of Documents
+limit() is used to restrict the number of documents returned by a query.
+This is helpful when displaying small chunks of data at a time (pagination), reducing data transfer, and
+improving performance.
+Shows only first 2 records: db.students.find().limit(2)
+
+
+SORT – Sort the Results
+sort() rearranges the resulting documents in ascending (1) or descending (-1) order based on a selected
+field. Sorting is useful in ranking, leaderboard display, alphabetical listing, and analytics.
+Sort alphabetically by name (ascending - A–Z): db.students.find().sort({ name: 1 })
+Sort marks highest to lowest (descending): db.students.find().sort({ marks: -1 })
+
+
+SKIP – Skip Records
+skip() is used to ignore a specified number of documents from the beginning of the result set.
+It is mainly used for pagination along with limit() to fetch data page-wise.
+Skip first 2 documents and show remaining: db.students.find().skip(2)
